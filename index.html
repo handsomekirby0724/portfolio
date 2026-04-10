@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Huang | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <div class="grid-background"></div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">> KEVIN_HUANG_</div>
+            <div class="nav-links">
+                <a href="#about">~/about</a>
+                <a href="#skills">~/skills</a>
+                <a href="#timeline">~/timeline</a>
+                <a href="#projects">~/projects</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero section-padding">
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-title">guest@kevin-portfolio:~</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="prompt"><span class="user">guest@kevin</span>:<span class="path">~</span>$ ./hello.sh</p>
+                    <h1 class="glitch" data-text="KEVIN HUANG">KEVIN HUANG</h1>
+                    <p class="typewriter-text" id="typewriter"></p>
+                    <div class="hero-actions mt-lg">
+                        <a href="#about" class="btn btn-primary">Init_System()</a>
+                        <a href="#projects" class="btn btn-outline">View_Projects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-padding fade-in">
+            <div class="section-title">
+                <h2>>> 01. ABOUT_ME</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm Kevin Huang, a 14-year-old high school student exploring the frontiers of computer science, artificial intelligence, and robotics.</p>
+                    <p>Fascinated by emerging technologies, I spend my time diving into algorithms through Harvard's CS50x, building logic in Python and C, and experimenting with open-source AI tools.</p>
+                    <div class="stats-grid mt-md">
+                        <div class="stat-card">
+                            <span class="stat-val">14</span>
+                            <span class="stat-label">Years Old</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-val">HS</span>
+                            <span class="stat-label">Student</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-val">AI/CS</span>
+                            <span class="stat-label">Focus</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="cyber-frame">
+                        <div class="frame-corners"></div>
+                        <div class="binary-rain">01001011 01000101 01010110 01001001 01001110</div>
+                        <div class="status-indicator">
+                            <span class="pulse"></span> SYSTEM_ONLINE
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section-padding fade-in">
+            <div class="section-title">
+                <h2>>> 02. TECH_STACK</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>[ Languages ]</h3>
+                    <ul class="skill-list">
+                        <li><span class="bracket">[</span> Python <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> C <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> HTML/CSS/JS <span class="bracket">]</span></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>[ Platforms & Tools ]</h3>
+                    <ul class="skill-list">
+                        <li><span class="bracket">[</span> GitHub <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> Google Colab <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> Scratch <span class="bracket">]</span></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>[ AI & LLMs ]</h3>
+                    <ul class="skill-list">
+                        <li><span class="bracket">[</span> Ollama <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> ChatGPT <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> NotebookLM <span class="bracket">]</span></li>
+                        <li><span class="bracket">[</span> TRAE.ai <span class="bracket">]</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="timeline-section section-padding fade-in">
+            <div class="section-title">
+                <h2>>> 03. EXPERIENCE_LOG</h2>
+                <div class="line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item left fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week -1 ]</span>
+                        <h3>Exploration Initiated</h3>
+                        <p>Different ways to use AI (ChatGPT, Ollama, Google Colab). Started Harvard's CS50x intro to computer science. Set up GitHub repo and synced with Google Colab.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week 0 ]</span>
+                        <h3>AI & Notebooks</h3>
+                        <p>Completed AI Class ASEAN in-depth course and earned certificate. Created CS50x notebook using NotebookLM with mindmap and media. Started Scratch projects and ran Ollama via PowerShell.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week 1 ]</span>
+                        <h3>First Code</h3>
+                        <p>Wrote, compiled, and ran first C code: <code>hello.c</code>. Set up CS50x codespace and learned terminal commands (mkdir, cd). Expanded Scratch projects with new sprites and movements.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week 2 ]</span>
+                        <h3>CS50x Problem Sets</h3>
+                        <p>Tackled week 1 problem sets in C, including <code>me</code>, <code>tree</code>, <code>cash</code>, and <code>credit</code>.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week 3 ]</span>
+                        <h3>Science Centre Robofest</h3>
+                        <p>Attended the Robofest featuring electronic music and impressive robotics: fighting robots that keep balance, soccer robots, and firefighter robot dogs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right fade-in-up">
+                    <div class="timeline-content cyber-card">
+                        <span class="date">[ Week 4 ]</span>
+                        <h3>ByteDance & Python</h3>
+                        <p>Visited ByteDance offices. Learned about Red and Blue team cybersecurity operations. Enjoyed the massive canteen. Continued Python exploration in Google Colab.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section-padding fade-in">
+            <div class="section-title">
+                <h2>>> 04. DEPLOYED_MODULES</h2>
+                <div class="line"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card cyber-card">
+                    <div class="card-header">
+                        <span class="folder-icon">📁</span>
+                        <a href="https://github.com/handsomekirby0724/CS50x" target="_blank" rel="noopener noreferrer" class="ext-link">🔗</a>
+                    </div>
+                    <h3 class="project-title">CS50x Repository</h3>
+                    <p class="project-desc">My GitHub repository containing all assignments and problem sets from Harvard's CS50x course, including C and Python files.</p>
+                    <div class="tech-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="project-card cyber-card">
+                    <div class="card-header">
+                        <span class="folder-icon">📁</span>
+                        <a href="https://colab.research.google.com/drive/1T885n2g8DlAv3adDsfauDmxjP51HkOrA?usp=sharing" target="_blank" rel="noopener noreferrer" class="ext-link">🔗</a>
+                    </div>
+                    <h3 class="project-title">Python Colab Space</h3>
+                    <p class="project-desc">Cloud-based Python programming environment synced with my GitHub repository. Experimenting with scripts and algorithms.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Google Colab</span>
+                    </div>
+                </div>
+
+                <div class="project-card cyber-card">
+                    <div class="card-header">
+                        <span class="folder-icon">📁</span>
+                        <a href="https://scratch.mit.edu/projects/1299647514/" target="_blank" rel="noopener noreferrer" class="ext-link">🔗</a>
+                    </div>
+                    <h3 class="project-title">Scratch Game</h3>
+                    <p class="project-desc">Interactive game built with Scratch featuring custom sprites, movements, and logic blocks to learn programming fundamentals.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Scratch</span>
+                        <span class="tag">Logic</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Built by Kevin Huang | System Terminated.</p>
+            <div class="social-links">
+                <a href="https://github.com/handsomekirby0724/CS50x" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
